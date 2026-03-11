@@ -21,11 +21,10 @@ function Register() {
 
   const submit = async () => {
     try {
-      const res = await axios.post(
-        "http://localhost:8080/reg",
-        data
-      );
+      //const res = await axios.post("http://localhost:8080/reg",data     );
+const res= await axios.post("https://cabsystem-new.onrender.com/register",data);
 
+  
       console.log(res.data);
 
       navigate("/h");
